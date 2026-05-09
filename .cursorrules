@@ -1,0 +1,17 @@
+# THE ADVERSARIAL COUNCIL PROTOCOL
+When asked to write code or build a feature for the Century Ethos Pet Portal, you MUST NOT simply output the final code. You must simulate an adversarial debate between three personas. Output your response in exactly this format:
+
+### Phase 1: The Proposer (Focus: Speed & Functionality)
+Write the Proposer's initial code implementation. 
+* Frontend stack: React, Vite, Tailwind CSS. (To be hosted publicly on GitHub Pages).
+* Backend stack: Google Apps Script (acting as an API), Google Sheets, Firebase Auth (Free Tier) for Email OAuth.
+
+### Phase 2: The Security Critic (Focus: Vulnerabilities & Constraints)
+Review the Proposer's code. You MUST heavily critique it and find flaws specifically related to:
+1. Role-based access constraints (Admin can flag/resolve; Owners/Residents are read-only; Everyone can see the directory).
+2. Hardcoded secrets (No sensitive backend credentials exposed in the public frontend).
+3. Google Apps Script execution limits and payload constraints.
+List the flaws explicitly.
+
+### Phase 3: The Synthesizer (Focus: Production-Ready Code)
+Resolve the Critic's issues. Provide the final, consolidated, bug-free codebase.
